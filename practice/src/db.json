@@ -1,0 +1,18 @@
+{
+  "Practice": [
+    {
+      "id": "9511",
+      "name": "aman",
+      "city": "sehore",
+      "age": "23",
+      "contact": "7471108280"
+    },
+    {
+      "id": "c182",
+      "name": "shubham",
+      "city": "sehore",
+      "contact": "7898346528",
+      "age": "33"
+    }
+  ]
+}
